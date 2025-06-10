@@ -121,7 +121,7 @@ $config = array(
      * Options: [syslog,file,errorlog]
      *
      */
-    'logging.level' => SimpleSAML_Logger::NOTICE,
+    'logging.level' => SimpleSAML_Logger::ERR,
     'logging.handler' => 'syslog',
 
     /*

@@ -82,6 +82,9 @@ services:
       BLACKFIRE_CLIENT_TOKEN:
       PRIMARY: ${PRIMARY:-local}
       PHP_XDEBUG_MODE: ${PHP_XDEBUG_MODE:-develop}
+      XDEBUG_SESSION: 1
+      XDEBUG_MODE: develop,debug
+      XDEBUG_CONFIG: client_host=host.docker.internal start_with_request=yes idekey=VSCODE
     volumes:
       - '${REPO_PATH_SERVER}:/var/www/html'
       - '${REPO_PATH_SERVER}/apps-extra:/var/www/html/apps-extra'
